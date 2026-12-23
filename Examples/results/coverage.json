@@ -1,0 +1,82 @@
+{
+  "coveredLines": 807,
+  "executableLines": 990,
+  "lineCoverage": 0.8151515151515152,
+  "targets": [
+    {
+      "buildProductPath": "/Users/dev/Build/Products/Debug/App.app",
+      "coveredLines": 330,
+      "executableLines": 500,
+      "files": [
+        {
+          "coveredLines": 168,
+          "executableLines": 240,
+          "functions": [],
+          "lineCoverage": 0.7,
+          "name": "Checkout.swift",
+          "path": "/Users/dev/App/App/Checkout.swift"
+        },
+        {
+          "coveredLines": 150,
+          "executableLines": 160,
+          "functions": [],
+          "lineCoverage": 0.9375,
+          "name": "Login.swift",
+          "path": "/Users/dev/App/App/Login.swift"
+        },
+        {
+          "coveredLines": 12,
+          "executableLines": 100,
+          "functions": [],
+          "lineCoverage": 0.12,
+          "name": "Settings.swift",
+          "path": "/Users/dev/App/App/Settings.swift"
+        }
+      ],
+      "lineCoverage": 0.66,
+      "name": "App.app"
+    },
+    {
+      "buildProductPath": "/Users/dev/Build/Products/Debug/Kit.framework",
+      "coveredLines": 177,
+      "executableLines": 190,
+      "files": [
+        {
+          "coveredLines": 96,
+          "executableLines": 100,
+          "functions": [],
+          "lineCoverage": 0.96,
+          "name": "Money.swift",
+          "path": "/Users/dev/App/Kit/Money.swift"
+        },
+        {
+          "coveredLines": 81,
+          "executableLines": 90,
+          "functions": [],
+          "lineCoverage": 0.9,
+          "name": "Dates.swift",
+          "path": "/Users/dev/App/Kit/Dates.swift"
+        }
+      ],
+      "lineCoverage": 0.9315789473684211,
+      "name": "Kit.framework"
+    },
+    {
+      "buildProductPath": "/Users/dev/Build/Products/Debug/AppTests.xctest",
+      "coveredLines": 300,
+      "executableLines": 300,
+      "files": [
+        {
+          "coveredLines": 300,
+          "executableLines": 300,
+          "functions": [],
+          "lineCoverage": 1.0,
+          "name": "CheckoutTests.swift",
+          "path": "/Users/dev/App/AppTests/CheckoutTests.swift"
+        }
+      ],
+      "lineCoverage": 1.0,
+      "name": "AppTests.xctest"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "configurations" : [
+    {
+      "id" : "C1000000-0000-4000-8000-000000000003",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : false
+  },
+  "testTargets" : [
+    {
+      "selectedTests" : [
+        "SmokeTests/testLaunch()"
+      ],
+      "target" : {
+        "containerPath" : "container:App.xcodeproj",
+        "identifier" : "A10000000000000000000003",
+        "name" : "AppUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

@@ -1,0 +1,24 @@
+{
+  "configurations" : [
+    {
+      "id" : "C1000000-0000-4000-8000-000000000004",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:App.xcodeproj",
+        "identifier" : "A10000000000000000000002",
+        "name" : "AppTests"
+      }
+    }
+  ],
+  "version" : 1
+}

@@ -1,0 +1,53 @@
+{
+  "configurations" : [
+    {
+      "id" : "C1000000-0000-4000-8000-000000000001",
+      "name" : "English",
+      "options" : {
+
+      }
+    },
+    {
+      "id" : "C1000000-0000-4000-8000-000000000002",
+      "name" : "Portuguese",
+      "options" : {
+        "language" : "pt",
+        "region" : "PT"
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : {
+      "targets" : [
+        {
+          "containerPath" : "container:App.xcodeproj",
+          "identifier" : "A10000000000000000000001",
+          "name" : "App"
+        }
+      ]
+    },
+    "testExecutionOrdering" : "random"
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "skippedTests" : [
+        "CheckoutTests/testRefund()",
+        "LegacyTests"
+      ],
+      "target" : {
+        "containerPath" : "container:App.xcodeproj",
+        "identifier" : "A10000000000000000000002",
+        "name" : "AppTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:App.xcodeproj",
+        "identifier" : "A10000000000000000000003",
+        "name" : "AppUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

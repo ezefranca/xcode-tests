@@ -1,0 +1,29 @@
+{
+  "title": "Test - App",
+  "environmentDescription": "App \u00b7 Built with macOS 26",
+  "topInsights": [],
+  "result": "Failed",
+  "totalTestCount": 42,
+  "passedTests": 39,
+  "failedTests": 2,
+  "skippedTests": 1,
+  "expectedFailures": 0,
+  "statistics": [],
+  "devicesAndConfigurations": [],
+  "testFailures": [
+    {
+      "testName": "testRefund()",
+      "targetName": "AppTests",
+      "failureText": "XCTAssertEqual failed: (\"9.99\") is not equal to (\"10.00\")",
+      "testIdentifier": 7,
+      "testIdentifierString": "CheckoutTests/testRefund()"
+    },
+    {
+      "testName": "testExpiredSession()",
+      "targetName": "AppTests",
+      "failureText": "Asynchronous wait failed: Exceeded timeout of 2 seconds",
+      "testIdentifier": 12,
+      "testIdentifierString": "LoginTests/testExpiredSession()"
+    }
+  ]
+}

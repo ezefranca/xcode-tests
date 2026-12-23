@@ -1,0 +1,33 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000001 /* App */ = {
+			isa = PBXNativeTarget;
+			name = App;
+			productName = App;
+		};
+		A10000000000000000000002 /* AppTests */ = {
+			isa = PBXNativeTarget;
+			name = AppTests;
+			productName = AppTests;
+		};
+		A10000000000000000000003 /* AppUITests */ = {
+			isa = PBXNativeTarget;
+			name = AppUITests;
+			productName = AppUITests;
+		};
+		A10000000000000000000004 /* Settings */ = {
+			isa = PBXNativeTarget;
+			name = Settings;
+			productName = Settings;
+		};
+/* End PBXNativeTarget section */
+	};
+	rootObject = A10000000000000000000000 /* Project object */;
+}

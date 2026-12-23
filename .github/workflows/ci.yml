@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Build and test
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Swift version
+        run: swift --version
+      - name: Build
+        run: swift build
+      - name: Test
+        run: swift test
+      - name: Release build runs on the example project
+        run: |
+          swift build -c release
+          bin="$(swift build -c release --show-bin-path)/xcode-tests"
+          "$bin" --version
+          "$bin" schemes Examples
+          "$bin" skipped Examples --json > first.json
+          "$bin" skipped Examples --json > second.json
+          cmp first.json second.json
+          # The example has skipped tests and a missing test plan on purpose: check must say so with exit 3.
+          code=0; "$bin" check Examples || code=$?
+          test "$code" -eq 3
+          code=0; "$bin" coverage check Examples/results/coverage.json --min 80 || code=$?
+          test "$code" -eq 3
+          "$bin" coverage check Examples/results/coverage.json --min 70
+          "$bin" coverage off Examples --all --dry-run
+          git diff --exit-code Examples
+      - name: A real test run, read back
+        run: |
+          # The core tests of this package, run by xcodebuild with coverage, give a real result bundle.
+          bin="$(swift build -c release --show-bin-path)/xcode-tests"
+          xcodebuild test -scheme xcode-tests-Package -destination 'platform=macOS' -enableCodeCoverage YES \
+            -only-testing:XcodeTestsCoreTests -resultBundlePath run.xcresult -derivedDataPath .build/xcode -quiet
+          "$bin" results run.xcresult
+          "$bin" coverage report run.xcresult --targets XcodeTestsCore
+          "$bin" coverage check run.xcresult --targets XcodeTestsCore --min 60
+      - name: Formula syntax
+        run: ruby -c Formula/xcode-tests.rb
