@@ -217,6 +217,16 @@ make demo      # draws assets/demo.gif again from the command's real output
 - GitHub Actions runs both on every push, then runs this package's own core tests with `xcodebuild` and reads the real result bundle back with `results`, `coverage report` and `coverage check`.
 - The version lives in `VERSION`, `XcodeTestsVersion.number`, the formula's tag and the top entry of `CHANGELOG.md`; a test fails if they disagree.
 
+## The family
+
+Tools of the same shape, one for each thing Xcode keeps behind its windows: a native binary, `--json` on every command, and a skill for agents.
+
+- [xcode-frameworks](https://github.com/ezefranca/xcode-frameworks) reads and sets how an Xcode project links and embeds its frameworks.
+- [xcode-permissions](https://github.com/ezefranca/xcode-permissions) reads, checks and sets the permissions an Xcode project declares.
+- [xcode-tools](https://github.com/ezefranca/xcode-tools) reaches what Xcode shows only in its windows.
+- [xcode-instruments](https://github.com/ezefranca/xcode-instruments) records Instruments traces and reads them as numbers.
+- [xcode-assets](https://github.com/ezefranca/xcode-assets) finds the assets of an Xcode project that nothing uses, and eight other asset problems.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
